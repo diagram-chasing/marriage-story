@@ -24,7 +24,7 @@ export const story = {
 	 * running `pnpm sync-standard-site` there. Empty means the build injects
 	 * only the publication tag.
 	 */
-	atprotoDocument: ''
+	atprotoDocument: 'at://did:plc:pbzkofwfyokqzouibm2bcfo4/site.standard.document/3n4sekys4ck5o'
 };
 
 /** The story lives at diagramchasing.fun{BASE_PATH} through a Netlify 200-rewrite proxy. */

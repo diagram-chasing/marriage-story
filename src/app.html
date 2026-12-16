@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="%paraglide.lang%">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<link rel="icon" type="image/png" sizes="32x32" href="%sveltekit.assets%/favicon.png" />
+		<meta name="theme-color" content="#30152e" />
+		<style>
+			/* opening-fonts */
+		</style>
+		<script>
+			// Decode the embedded faces while the rest of the page is still downloading.
+			if (document.documentElement.lang === 'en') {
+				document.fonts.load('400 1em "PT Serif"');
+				document.fonts.load('600 1em "PT Serif"');
+			}
+		</script>
+		%sveltekit.head%
+	</head>
+
+	<body data-sveltekit-preload-data="hover">
+		<div style="display: contents">%sveltekit.body%</div>
+	</body>
+</html>

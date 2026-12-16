@@ -1,0 +1,14 @@
+# Package Managers
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+bun.lock
+bun.lockb
+
+# Miscellaneous
+/static/
+
+# Generated inputs retain their source formatting.
+/src/lib/data/*.json
+/scripts/atlas.json
+/src/lib/paraglide/

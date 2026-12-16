@@ -1,0 +1,51 @@
+name: Preview Deploy
+
+on:
+  push:
+    branches: ['main']
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: netlify-preview
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: netlify-preview
+      url: ${{ steps.deployment.outputs.deploy-url }}${{ steps.build.outputs.base }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Build story
+        id: build
+        env:
+          VITE_PREVIEW: 'true'
+        run: |
+          pnpm build
+          node --input-type=module -e "import { BASE_PATH } from './story.config.js'; console.log('base=' + BASE_PATH)" >> "$GITHUB_OUTPUT"
+          printf '/*\n  X-Robots-Tag: noindex\n' >> build/_headers
+
+      - name: Deploy preview to Netlify
+        id: deployment
+        uses: nwtgck/actions-netlify@v3.0
+        with:
+          alias: preview
+          production-deploy: false
+          fails-without-credentials: true
+          publish-dir: ./build
+          netlify-config-path: ./netlify.toml
+          deploy-message: 'Preview of ${{ github.sha }}'
+        env:
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+          NETLIFY_SITE_ID: ${{ secrets.NETLIFY_SITE_ID }}

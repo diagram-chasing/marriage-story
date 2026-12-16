@@ -1,0 +1,222 @@
+{
+  "flow": {
+    "before": 15.42,
+    "left": 2.88,
+    "draft": 12.54,
+    "deleted": 8.1,
+    "added": 92.0,
+    "notice": 25.7
+  },
+  "reasons": [
+    {
+      "label": "Shifted",
+      "total": "1.30 crore",
+      "share": 45
+    },
+    {
+      "label": "Absent",
+      "total": "86 lakh",
+      "share": 30
+    },
+    {
+      "label": "Dead",
+      "total": "46 lakh",
+      "share": 16
+    },
+    {
+      "label": "Duplicate",
+      "total": "26 lakh",
+      "share": 9
+    }
+  ],
+  "groups": {
+    "wife": {
+      "all": 9.9,
+      "shift": 5.2,
+      "other": 4.7
+    },
+    "son": {
+      "all": 9.4,
+      "shift": 4.4,
+      "other": 5.0
+    },
+    "daughter": {
+      "all": 22.6,
+      "shift": 16.3,
+      "other": 6.3
+    }
+  },
+  "counts": {
+    "listed": 71500000,
+    "actual": 16100000,
+    "expected": 7100000,
+    "difference": 9100000
+  },
+  "siblings": [
+    25.8,
+    6.4
+  ],
+  "daughters": [
+    {
+      "age": "20–24",
+      "left": 21.1,
+      "right": 14.3
+    },
+    {
+      "age": "25–29",
+      "left": 36.7,
+      "right": 28.4
+    },
+    {
+      "age": "30–34",
+      "left": 50.9,
+      "right": 38.7
+    },
+    {
+      "age": "35–39",
+      "left": 47.6,
+      "right": 32.5
+    }
+  ],
+  "wives": [
+    {
+      "age": "18–24",
+      "left": 23.06,
+      "right": 4.27
+    },
+    {
+      "age": "25–29",
+      "left": 21.98,
+      "right": 4.33
+    },
+    {
+      "age": "30–39",
+      "left": 22.88,
+      "right": 4.96
+    }
+  ],
+  "removed": [
+    {
+      "age": "18–19",
+      "left": 15.24,
+      "right": 10.82
+    },
+    {
+      "age": "20–24",
+      "left": 19.05,
+      "right": 9.58
+    },
+    {
+      "age": "25–29",
+      "left": 23.31,
+      "right": 10.15
+    },
+    {
+      "age": "30–39",
+      "left": 23.12,
+      "right": 14.85
+    },
+    {
+      "age": "40–49",
+      "left": 19.66,
+      "right": 17.33
+    },
+    {
+      "age": "50–59",
+      "left": 18.03,
+      "right": 17.4
+    },
+    {
+      "age": "60–69",
+      "left": 19.27,
+      "right": 19.27
+    },
+    {
+      "age": "70–79",
+      "left": 26.31,
+      "right": 25.73
+    },
+    {
+      "age": "80+",
+      "left": 38.68,
+      "right": 37.26
+    }
+  ],
+  "notices": [
+    {
+      "age": "18–19",
+      "left": 7.79,
+      "right": 4.45
+    },
+    {
+      "age": "20–24",
+      "left": 11.02,
+      "right": 4.16
+    },
+    {
+      "age": "25–29",
+      "left": 16.73,
+      "right": 4.22
+    },
+    {
+      "age": "30–39",
+      "left": 21.17,
+      "right": 4.86
+    },
+    {
+      "age": "40–49",
+      "left": 13.19,
+      "right": 4.5
+    },
+    {
+      "age": "50–59",
+      "left": 6.37,
+      "right": 4.0
+    },
+    {
+      "age": "60–69",
+      "left": 5.14,
+      "right": 4.15
+    },
+    {
+      "age": "70–79",
+      "left": 5.05,
+      "right": 4.6
+    },
+    {
+      "age": "80+",
+      "left": 4.06,
+      "right": 4.29
+    }
+  ],
+  "young": [
+    920,
+    865,
+    873
+  ],
+  "older": [
+    977,
+    981,
+    982
+  ],
+  "under40": [
+    22.6,
+    13.0
+  ],
+  "shifted": [
+    13.8,
+    5.4
+  ],
+  "booth": [
+    21.8,
+    9.7
+  ],
+  "hearing": [
+    3.9,
+    0.21
+  ],
+  "twenties": [
+    0.98,
+    0.45
+  ]
+}

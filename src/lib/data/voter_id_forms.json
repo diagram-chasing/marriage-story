@@ -1,0 +1,202 @@
+[
+  {
+    "state": "Punjab",
+    "service": "Marriage registration",
+    "caption": "From Punjab’s marriage registration form",
+    "fields": [
+      {
+        "number": "15.",
+        "label": "Contact Phone Number",
+        "voterId": false
+      },
+      {
+        "number": "16.",
+        "label": "Voter ID Card Number",
+        "voterId": true
+      },
+      {
+        "number": "17.",
+        "label": "Aadhaar Number (UID)",
+        "voterId": false
+      }
+    ],
+    "hindi": null,
+    "url": "https://punjab.gov.in/wp-content/uploads/2020/05/Punjab-Compulsary-Reg-Of-marriage.pdf"
+  },
+  {
+    "state": "Chhattisgarh",
+    "service": "Ration card",
+    "caption": "From Chhattisgarh’s ration card application",
+    "fields": [
+      {
+        "number": "5.",
+        "label": "Applicant’s date of birth as on Aadhaar",
+        "voterId": false
+      },
+      {
+        "number": "6.",
+        "label": "Applicant’s voter ID number",
+        "voterId": true
+      },
+      {
+        "number": "7.",
+        "label": "Applicant’s mobile number",
+        "voterId": false
+      }
+    ],
+    "hindi": [
+      "5. आधारकार्ड के अनुसार आवेदक की जन्म तिथि",
+      "6. आवेदक का मतदाता परिचय पत्र क्रमांक",
+      "7. आवेदक का मोबाईल नंबर"
+    ],
+    "url": "https://cdn.s3waas.gov.in/s3c45147dee729311ef5b5c3003946c48f/uploads/2023/08/2023082450.pdf"
+  },
+  {
+    "state": "Telangana",
+    "service": "Housing assistance",
+    "caption": "From Telangana’s housing assistance application",
+    "fields": [
+      {
+        "number": "13.",
+        "label": "Number of rooms in the dwelling Unit excluding kitchen",
+        "voterId": false
+      },
+      {
+        "number": "14.",
+        "label": "Voter ID Number of the Beneficiary",
+        "voterId": true
+      },
+      {
+        "number": "15.",
+        "label": "Aadhaar Card number of Beneficiary",
+        "voterId": false
+      }
+    ],
+    "hindi": null,
+    "url": "https://www.telangana.gov.in/wp-content/uploads/2023/03/ApplicationforGrantofDoubleBedRoomHouse-ApplicationForm.pdf"
+  },
+  {
+    "state": "Assam",
+    "service": "Education loan",
+    "caption": "From Assam’s education loan application",
+    "fields": [
+      {
+        "number": "14.",
+        "label": "Type of Identification Proof",
+        "voterId": false
+      },
+      {
+        "number": "(a)",
+        "label": "Voter ID No.",
+        "voterId": true
+      },
+      {
+        "number": "(b)",
+        "label": "Pass Port No.",
+        "voterId": false
+      }
+    ],
+    "hindi": null,
+    "url": "https://finance.assam.gov.in/sites/default/files/swf1/dms95_APPLICATION%20FORM%20FOR%20EDUCATION%20LOAN_1.pdf"
+  },
+  {
+    "state": "Goa",
+    "service": "Farmer’s card",
+    "caption": "From Goa’s farmer’s card application",
+    "fields": [
+      {
+        "number": "",
+        "label": "Aadhar Card No*",
+        "voterId": false
+      },
+      {
+        "number": "",
+        "label": "EPIC No",
+        "voterId": true
+      },
+      {
+        "number": "",
+        "label": "Bank Name",
+        "voterId": false
+      }
+    ],
+    "hindi": null,
+    "url": "https://www.goa.gov.in/wp-content/uploads/2020/03/krishi-card-Application-for-individual-farmer.pdf"
+  },
+  {
+    "state": "Haryana",
+    "service": "Widow’s pension",
+    "caption": "From Haryana’s widow’s pension application",
+    "fields": [
+      {
+        "number": "43.",
+        "label": "Bank account number",
+        "voterId": false
+      },
+      {
+        "number": "44.",
+        "label": "IFSC code",
+        "voterId": false
+      },
+      {
+        "number": "45.",
+        "label": "Voter ID number",
+        "voterId": true
+      }
+    ],
+    "hindi": [
+      "43. बैंक अकाउन्ट नम्बर",
+      "44. आई०एफ०एस०सी० कोड",
+      "45. वोटर आईडी नं०"
+    ],
+    "url": "https://cdnbbsr.s3waas.gov.in/s392bbd31f8e0e43a7da8a6295b251725f/uploads/2021/03/2021032566.pdf"
+  },
+  {
+    "state": "Meghalaya",
+    "service": "Residence certificate",
+    "caption": "From Meghalaya’s residence certificate application",
+    "fields": [
+      {
+        "number": "37.",
+        "label": "Father’s Nationality*",
+        "voterId": false
+      },
+      {
+        "number": "38.",
+        "label": "Mother’s Name in Full",
+        "voterId": false
+      },
+      {
+        "number": "41.",
+        "label": "Self/Parent’s/Guardian’s EPIC NO",
+        "voterId": true
+      }
+    ],
+    "hindi": null,
+    "url": "https://meghalaya.gov.in/sites/default/files/forms/Residential_Application_Form_0.pdf"
+  },
+  {
+    "state": "All India",
+    "service": "Child’s passport",
+    "caption": "From the passport declaration for a child",
+    "fields": [
+      {
+        "number": "",
+        "label": "Aadhaar Card No",
+        "voterId": false
+      },
+      {
+        "number": "",
+        "label": "or Voter ID Card No",
+        "voterId": true
+      },
+      {
+        "number": "",
+        "label": "or PAN Card No.",
+        "voterId": false
+      }
+    ],
+    "hindi": null,
+    "url": "https://www.passportindia.gov.in/AppOnlineProject/pdf/AnnexureD.pdf"
+  }
+]

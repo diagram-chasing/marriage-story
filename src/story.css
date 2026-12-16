@@ -1,0 +1,184 @@
+/* Load only the scripts used in the story. Chart names keep the same
+   serif as the canvas that measures them. */
+@font-face {
+	font-family: 'Source Sans 3 Variable';
+	src: url('@fontsource-variable/source-sans-3/files/source-sans-3-latin-wght-normal.woff2')
+		format('woff2');
+	font-weight: 200 900;
+	font-display: swap;
+}
+@font-face {
+	font-family: 'Noto Sans Devanagari Variable';
+	src: url('@fontsource-variable/noto-sans-devanagari/files/noto-sans-devanagari-devanagari-wght-normal.woff2')
+		format('woff2');
+	font-weight: 100 900;
+	font-display: swap;
+}
+@font-face {
+	font-family: 'Noto Serif Devanagari Variable';
+	src: url('@fontsource-variable/noto-serif-devanagari/files/noto-serif-devanagari-devanagari-wght-normal.woff2')
+		format('woff2');
+	font-weight: 100 900;
+	font-display: swap;
+}
+:root {
+	--ink: var(--foreground);
+	--grey: #626262;
+	--tick-size: clamp(0.75rem, 1.1vw, 0.9375rem);
+	--label-size: clamp(0.875rem, 1.2vw, 1.0625rem);
+	--vio: #5b2fc9;
+	--vio-t: rgb(91 47 201 / 0.1);
+	--mark: color-mix(in oklch, #fa6400 24%, white);
+	--route: #9b6549;
+	--serif: var(--font-heading);
+	--sans: var(--font-sans);
+	--gutter: clamp(14px, 3vw, 48px);
+}
+html {
+	scroll-padding-top: 16px;
+	color-scheme: light;
+}
+/* Public story theme, including its footer and portalled state picker. */
+:root:has(.edition) {
+	color-scheme: dark;
+	--mulberry: #30152e;
+	--pink: #edafd6;
+	--invitation-gold: #ffe1a0;
+	--roll-ink: #b08eab;
+	--background: var(--mulberry);
+	--foreground: #fde5ed;
+	--grey: #d2b0cd;
+	--vio: #ffb457;
+	--vio-t: rgb(255 180 87 / 12%);
+	--mark: #693358;
+	--name-highlight: var(--pink);
+	--route: var(--pink);
+	--popover: #48203f;
+	--border: #9e7092;
+	--map-unavailable: #97718e;
+	--popover-foreground: var(--ink);
+	--accent: var(--mark);
+	--accent-foreground: var(--ink);
+	--muted: var(--mark);
+	--muted-foreground: var(--grey);
+	--ring: var(--vio);
+}
+.edition mark {
+	color: inherit;
+}
+.edition {
+	--sans: 'Source Sans 3 Variable', var(--font-sans);
+	--display-face: var(--serif);
+	--text-scale: 1.035;
+	--text-weight: 400;
+	--emphasis: var(--invitation-gold);
+}
+.edition:lang(hi) {
+	--sans: 'Noto Sans Devanagari Variable', 'Source Sans 3 Variable', var(--font-sans);
+	--display-face: 'Noto Serif Devanagari Variable', var(--serif);
+	--text-scale: 1;
+	--text-weight: 420;
+}
+/* Keep the original line grid even when the optical size changes. */
+.edition
+	:where(
+		.chapter > p,
+		:is(.stream, .continuous) [data-step] p:not(.turn, figure p),
+		#excess > .intro,
+		#household > p
+	) {
+	font: var(--text-weight) calc(var(--body) * var(--text-scale)) / var(--line)
+		var(--prose-face, var(--sans));
+	letter-spacing: var(--tracking, normal);
+}
+/* Publication names share the invitation's italic face. */
+.edition:lang(en) :is(#kolkata, #sources) em {
+	font-family: var(--serif);
+}
+.edition .section-label {
+	font: 600 clamp(1.25rem, 1.85vw, 1.65rem) / 1.2 var(--display-face);
+	color: var(--pink);
+	text-wrap: balance;
+}
+.edition .section-label:lang(en) {
+	letter-spacing: -0.02em;
+}
+.edition .section-label:lang(hi) {
+	font-size: clamp(1.125rem, 1.65vw, 1.5rem);
+	line-height: 1.4;
+}
+.edition:lang(en) :is([data-panel='home'], .reprise, .paperwork) {
+	--text-weight: 430;
+}
+/* Both hypothetical journeys take place on the invitation paper. */
+.edition :is([data-panel='home'], .reprise) {
+	color-scheme: light;
+	--background: var(--pink);
+	--emphasis: var(--route);
+	--ink: var(--mulberry);
+	--grey: #643854;
+	--vio: #80143d;
+	--mark: #ffda97;
+	--name-highlight: var(--mark);
+	--route: #591b3d;
+	background: var(--background);
+	color: var(--ink);
+}
+.edition [data-panel='home'] {
+	padding-bottom: var(--figure-gap);
+}
+.edition :is([data-panel='home'], .reprise)::before {
+	content: '';
+	position: absolute;
+	inset: clamp(8px, 1.5vw, 16px);
+	border: 1px solid var(--route);
+	outline: 1px solid var(--route);
+	outline-offset: 3px;
+	background-image: var(--corner), var(--corner), var(--corner), var(--corner);
+	background-size: clamp(18px, 5.8vw, 42px);
+	background-position:
+		left top,
+		right top,
+		left bottom,
+		right bottom;
+	background-repeat: no-repeat;
+	background-origin: border-box;
+	pointer-events: none;
+	z-index: 2;
+}
+body {
+	-webkit-font-smoothing: antialiased;
+}
+button:enabled {
+	cursor: pointer;
+}
+button:focus-visible {
+	outline: 2px solid var(--ink);
+	outline-offset: 4px;
+}
+.together {
+	white-space: nowrap;
+}
+@media (max-width: 760px) {
+	:root {
+		--gutter: clamp(20px, 5.5vw, 24px);
+	}
+}
+@keyframes drawInk {
+	from {
+		transform: scaleX(0);
+	}
+}
+
+/* Installed Devanagari faces for both canvas measurements and live text. */
+:root:lang(hi) {
+	--font-heading:
+		'Noto Serif Devanagari', 'Kohinoor Devanagari', 'Nirmala UI', 'Noto Sans Devanagari', serif;
+	--font-sans: 'Noto Sans Devanagari', 'Kohinoor Devanagari', 'Nirmala UI', sans-serif;
+}
+
+.edition.reader *,
+:root:has(.edition.reader) [data-slot='select-content'] {
+	animation: none !important;
+	transition: none !important;
+}

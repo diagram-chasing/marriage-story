@@ -1,0 +1,50 @@
+@import '@fontsource-variable/public-sans';
+@import '@fontsource-variable/public-sans/wght-italic.css';
+@import '@fontsource-variable/ibm-plex-sans';
+@import '@fontsource-variable/ibm-plex-sans/wght-italic.css';
+@import '@fontsource-variable/newsreader/standard.css';
+@import '@fontsource-variable/newsreader/standard-italic.css';
+
+/* Sans is the published typography. Only load alternatives in the dev preview. */
+.edition[data-type='original'] {
+	--sans: var(--font-sans);
+	--display-face: var(--serif);
+	--prose-face: var(--serif);
+	--text-scale: 1;
+	--tracking: -0.01em;
+}
+.edition:is([data-type='hybrid'], [data-type='sans']):lang(en) {
+	&:where([data-face='public']) {
+		--sans: 'Public Sans Variable', sans-serif;
+		--text-scale: 0.955;
+		--text-weight: 390;
+		--tracking: -0.015em;
+	}
+	&:where([data-face='plex']) {
+		--sans: 'IBM Plex Sans Variable', sans-serif;
+		--text-scale: 0.975;
+		--text-weight: 410;
+		--tracking: -0.01em;
+	}
+}
+.edition[data-type='serif'] {
+	--display-face: 'Newsreader Variable', var(--serif);
+	--prose-face: var(--display-face);
+	--text-scale: 1.045;
+	--text-weight: 440;
+	--tracking: 0em;
+}
+.edition[data-type='hybrid'] :is([data-panel='home'], .reprise, #check, #address, #kolkata) {
+	--prose-face: var(--display-face);
+	--text-weight: 400;
+	--text-scale: 1;
+	--tracking: -0.01em;
+}
+.edition[data-type='serif']:lang(hi) {
+	--display-face: 'Noto Serif Devanagari Variable', var(--serif);
+	--text-scale: 1;
+}
+.edition[data-type]:lang(hi),
+.edition[data-type='hybrid']:lang(hi) [data-panel] {
+	--tracking: normal;
+}

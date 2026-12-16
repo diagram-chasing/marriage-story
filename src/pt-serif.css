@@ -1,0 +1,13 @@
+/* Keep both opening weights available at first paint. See static/pt-serif-license.txt. */
+@font-face {
+	font-family: 'PT Serif';
+	src: url('./lib/assets/pt-serif/regular.woff2?inline') format('woff2');
+	font-weight: 400 500;
+	font-display: swap;
+}
+@font-face {
+	font-family: 'PT Serif';
+	src: url('./lib/assets/pt-serif/bold.woff2?inline') format('woff2');
+	font-weight: 600 700;
+	font-display: swap;
+}
